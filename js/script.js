@@ -192,6 +192,35 @@ function initCookie() {
   }
 }
 
+function initDropdown() {
+  const toggles = document.querySelectorAll("[data-dropdown-toggle]");
+  
+  toggles.forEach(toggle => {
+    const menu = toggle.nextElementSibling;
+    if (!menu) return;
+
+    toggle.addEventListener("click", (e) => {
+      e.preventDefault();
+      const isOpen = toggle.getAttribute("aria-expanded") === "true";
+      
+      toggle.setAttribute("aria-expanded", String(!isOpen));
+      menu.hidden = isOpen;
+    });
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("[data-dropdown-toggle]") && !e.target.closest("[data-dropdown-menu]")) {
+      toggles.forEach(toggle => {
+        toggle.setAttribute("aria-expanded", "false");
+        if (toggle.nextElementSibling) {
+          toggle.nextElementSibling.hidden = true;
+        }
+      });
+    }
+  });
+}
+
+
 // ==========================================
 // ЗАПУСК ВСЕХ КОМПОНЕНТОВ (Шаг 10)
 // ==========================================
@@ -203,4 +232,5 @@ document.addEventListener("DOMContentLoaded", () => {
   initModal();
   initForm();
   initCookie();
+  initDropdown();
 });
