@@ -305,6 +305,5 @@ button { cursor: pointer; font-family: inherit; }
     background: transparent;
     margin-top: 0;
     padding-left: 20px;
-    border-left: 2px solid var(--accent);
   }
 }
