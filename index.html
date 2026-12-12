@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bright Lights — Official Site</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- 1. КОМПОНЕНТ: Меню -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <img src="images/logo.png" alt="Bright Lights Logo" width="223" height="60">
+      </a>
+      <button class="menu-button" type="button" data-menu-toggle aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" data-menu id="main-menu" aria-label="Основная навигация">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#music">Music</a>
+        <a href="#media">Media</a>
+        <a href="#tours">Tours</a>
+        <a href="#contacts">Contacts</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__bg" style="background-image: url('images/hero-bg.jpg');"></div>
+      <div class="container hero__content">
+        <h2 class="hero__subtitle">New Single</h2>
+        <h1 class="hero__title">War For Love</h1>
+        
+        <div class="audio-player">
+          <button class="play-btn-icon" aria-label="Play">▶</button>
+          <div class="progress-track">
+            <div class="progress-bar"></div>
+            <div class="progress-thumb"></div>
+          </div>
+          <span class="time-text">00:22-02:54</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. КОМПОНЕНТ: Табы/Карточки новостей -->
+    <section class="section news" id="news">
+      <div class="container">
+        <div class="tabs" data-tabs>
+          <div class="tab-list" role="tablist" aria-label="Новости">
+            <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-tab="latest">Latest</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="archive">Archive</button>
+          </div>
+
+          <div class="tab-panel" data-panel="latest">
+            <div class="news__grid">
+              <article class="news-card">
+                <img src="images/news-1.jpg" alt="Studio" class="news-card__img">
+                <div class="news-card__content">
+                  <p>Working on my upcoming full-length album that's releasing later this year.</p>
+                </div>
+              </article>
+              <article class="news-card">
+                <img src="images/news-2.jpg" alt="Halloween" class="news-card__img">
+                <div class="news-card__content">
+                  <p>Halloween vibes. <br>Listen my new track!</p>
+                </div>
+              </article>
+              <article class="news-card">
+                <img src="images/news-3.jpg" alt="WarForLove" class="news-card__img">
+                <div class="news-card__content">
+                  <p>WarForLove is OUT NOW!! <br>Stream it here!</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-panel="archive" hidden>
+            <p style="color: var(--text-muted); text-align: center; padding: 40px 0;">No archived news yet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__text">
+          <h2 class="section-title">
+            <img src="images/equalizer.png" alt="" class="equalizer-icon">
+            Bright Lights
+          </h2>
+          <p class="about__desc">Bright Lights is a multi-Grammy nominated singer, songwriter, DJ and record producer. She has written for numerous pop stars including Britney Spears, Justin Bieber, Usher and Beyoncé. Her catalog has amassed over 1 billion streams worldwide. More than 100 million of those streams can be attributed to her artist career and include such hits as Porter Robinson's "Language", 3LAU's "How You Love Me" and her own single "Runaway". She was also a featured vocalist on Zedd's #1 Clarity album. Her latest music video, "Put It Down", reached 1 million streams in the first week, releasing independently. Bright Lights is currently in the studio working on a self-produced album slated for release in 2020.</p>
+          
+          <div class="about__tags">
+            <div class="tag"><span class="tag__square"></span> Based in: Los Angeles</div>
+            <div class="tag"><span class="tag__square"></span> Founded in 2011</div>
+            <div class="tag"><span class="tag__square"></span> Genre: #DancePop</div>
+            <div class="tag"><span class="tag__square"></span> Label: 333 Recordings</div>
+          </div>
+        </div>
+        <div class="about__image">
+            <img src="images/about-photo-1.jpg" alt="Bright Lights 1" class="about__img shape-leaf-30">
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="section quote-section">
+      <div class="container">
+        <div class="quote-wrapper">
+          <div class="quote-text-wrap">
+            <img src="images/quote-icon.svg" alt="" class="quote-mark-img">
+            <p class="quote__text">In an age where mainstream music is designed to be as easily consumed as possible, listening to Bright Lights is refreshing, to say the least. Her sound is perfect for radio but complex enough to separate her from other pop newcomers.</p>
+          </div>
+          <hr class="quote__line">
+          <a href="#" class="quote__link">PopULove.net</a>
+          
+          <div class="quote__image-wrapper">
+            <img src="images/mtv-photo.jpg" alt="MTV" class="quote__img shape-leaf-30">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. КОМПОНЕНТ: Аккордеон -->
+    <section class="section tracks" id="music">
+      <div class="container tracks__grid">
+        <div class="tracks__cover-wrap">
+          <img src="images/track-cover.jpg" alt="Cover" class="tracks__cover">
+        </div>
+        <div class="tracks__content">
+          <h2 class="section-title">
+            <img src="images/equalizer.png" alt="" class="equalizer-icon">
+            Last tracks
+          </h2>
+          
+          <div class="audio-player audio-player--mini">
+            <button class="play-btn-icon" aria-label="Play">▶</button>
+            <div class="progress-track">
+              <div class="progress-bar" style="width: 25%;"></div>
+              <div class="progress-thumb" style="left: 25%;"></div>
+            </div>
+            <span class="time-text">00:47-03:30</span>
+          </div>
+
+          <div class="tracklist" data-accordion>
+            <div class="accordion-item">
+              <button class="accordion-header" type="button" data-accordion-button aria-expanded="false">
+                <span class="track-num">01</span>
+                <span class="track-name">3LAU, Bright Lights — How You Love Me</span>
+              </button>
+              <div class="accordion-content" data-accordion-content hidden>
+                <p>Текст песни...</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-header" type="button" data-accordion-button aria-expanded="false">
+                <span class="track-num">02</span>
+                <span class="track-name">Bright Lights, Kaleena Zanders, Kandy — War For Love</span>
+              </button>
+              <div class="accordion-content" data-accordion-content hidden>
+                <p>Текст песни...</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-header" type="button" data-accordion-button aria-expanded="false">
+                <span class="track-num">03</span>
+                <span class="track-name">Pink Is Punk, Benny Benassi, Bright Lights — Ghost</span>
+              </button>
+              <div class="accordion-content" data-accordion-content hidden>
+                <p>Текст песни...</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-header" type="button" data-accordion-button aria-expanded="false">
+                <span class="track-num">04</span>
+                <span class="track-name">Hardwell, Dyro, Bright Lights — Never Say Goodbye</span>
+              </button>
+              <div class="accordion-content" data-accordion-content hidden>
+                <p>Текст песни...</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-header" type="button" data-accordion-button aria-expanded="false">
+                <span class="track-num">05</span>
+                <span class="track-name">Zeds Dead, Dirtyphonics, Bright Lights — Where Are You Now</span>
+              </button>
+              <div class="accordion-content" data-accordion-content hidden>
+                <p>Текст песни...</p>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-header" type="button" data-accordion-button aria-expanded="false">
+                <span class="track-num">06</span>
+                <span class="track-name">Zedd, Bright Lights — Follow You Down</span>
+              </button>
+              <div class="accordion-content" data-accordion-content hidden>
+                <p>Текст песни...</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="follow-me">
+            <span>Follow me:</span>
+            <a href="#" class="social-icon">
+              <img src="images/icon-spotify.svg" alt="Spotify" class="social-icon-img"> Spotify
+            </a>
+            <a href="#" class="social-icon">
+              <img src="images/icon-apple.svg" alt="iTunes" class="social-icon-img"> iTunes
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section gallery" id="media">
+      <div class="container">
+        <div class="gallery__grid">
+          <div class="gallery__item gallery__item--tall-left">
+            <img src="images/gallery-1.jpg" alt="Concert" class="gallery__img shape-leaf-30">
+            <div class="gallery__overlay"><span class="gallery__text">Concert</span></div>
+          </div>
+          <div class="gallery__item gallery__item--small-1">
+            <img src="images/gallery-2.jpg" alt="Concert" class="gallery__img shape-leaf-30">
+            <div class="gallery__overlay"><span class="gallery__text">Live Show</span></div>
+          </div>
+          <div class="gallery__item gallery__item--small-2">
+            <img src="images/gallery-3.jpg" alt="Concert" class="gallery__img shape-leaf-30">
+            <div class="gallery__overlay"><span class="gallery__text">Festival</span></div>
+          </div>
+          <div class="gallery__item gallery__item--wide">
+            <img src="images/gallery-4.jpg" alt="Concert" class="gallery__img shape-leaf-30">
+            <div class="gallery__overlay"><span class="gallery__text">EDC Las Vegas Mainstage</span></div>
+          </div>
+          <div class="gallery__item gallery__item--tall-right">
+            <img src="images/gallery-5.jpg" alt="Concert" class="gallery__img shape-leaf-30">
+            <div class="gallery__overlay"><span class="gallery__text">Party</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. КОМПОНЕНТ: Слайдер -->
+    <section class="section tours" id="tours">
+      <div class="container tours__container">
+        <button class="slider-btn slider-btn--prev" type="button" data-slider-prev aria-label="Назад">
+          <span class="arrow-icon"></span>
+        </button>
+        
+        <div class="tours__slider" data-slider>
+          <div class="tours__grid">
+            <!-- Карточка 1 -->
+            <article class="tour-card shape-leaf-30" data-slide>
+              <img src="images/tour-1.jpg" alt="Tour 1" class="tour-card__img">
+              <div class="tour-card__info">
+                <span class="tour-card__city">Chandler, AZ</span>
+                <h3 class="tour-card__venue">The Park at Wild Horse Pass</h3>
+                <div class="tour-card__bottom">
+                  <span class="tour-card__date">APR 02 2021</span>
+                </div>
+              </div>
+              <button class="btn btn--small shape-leaf-30" type="button" data-modal-open>TICKETS</button>
+            </article>
+            
+            <!-- Карточка 2 -->
+            <article class="tour-card shape-leaf-30" data-slide>
+              <img src="images/tour-2.jpg" alt="Tour 2" class="tour-card__img">
+              <div class="tour-card__info">
+                <span class="tour-card__city">Ibiza, IBZ</span>
+                <h3 class="tour-card__venue">Swag Ibiza Club</h3>
+                <div class="tour-card__bottom">
+                  <span class="tour-card__date">JUL 08 2021</span>
+                </div>
+              </div>
+              <button class="btn btn--small shape-leaf-30" type="button" data-modal-open>TICKETS</button>
+            </article>
+            
+            <!-- Карточка 3 -->
+            <article class="tour-card shape-leaf-30" data-slide>
+              <img src="images/tour-3.jpg" alt="Tour 3" class="tour-card__img">
+              <div class="tour-card__info">
+                <span class="tour-card__city">Ibiza, IBZ</span>
+                <h3 class="tour-card__venue">El Swing Ibiza</h3>
+                <div class="tour-card__bottom">
+                  <span class="tour-card__date">JUL 10 2021</span>
+                </div>
+              </div>
+              <button class="btn btn--small shape-leaf-30" type="button" data-modal-open>TICKETS</button>
+            </article>
+
+            <!-- Карточка 4 (Дублируем для работы карусели) -->
+            <article class="tour-card shape-leaf-30" data-slide>
+              <img src="images/tour-1.jpg" alt="Tour 4" class="tour-card__img">
+              <div class="tour-card__info">
+                <span class="tour-card__city">Miami, FL</span>
+                <h3 class="tour-card__venue">Ultra Music Festival</h3>
+                <div class="tour-card__bottom">
+                  <span class="tour-card__date">MAR 26 2022</span>
+                </div>
+              </div>
+              <button class="btn btn--small shape-leaf-30" type="button" data-modal-open>TICKETS</button>
+            </article>
+
+            <!-- Карточка 5 (Дублируем для работы карусели) -->
+            <article class="tour-card shape-leaf-30" data-slide>
+              <img src="images/tour-2.jpg" alt="Tour 5" class="tour-card__img">
+              <div class="tour-card__info">
+                <span class="tour-card__city">Las Vegas, NV</span>
+                <h3 class="tour-card__venue">EDC Las Vegas</h3>
+                <div class="tour-card__bottom">
+                  <span class="tour-card__date">MAY 20 2022</span>
+                </div>
+              </div>
+              <button class="btn btn--small shape-leaf-30" type="button" data-modal-open>TICKETS</button>
+            </article>
+          </div>
+        </div>
+
+        <button class="slider-btn slider-btn--next" type="button" data-slider-next aria-label="Вперед">
+          <span class="arrow-icon"></span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__logo">
+        <img src="images/logo.png" alt="Bright Lights Logo" width="180" height="50">
+      </div>
+      
+      <div class="footer__contacts">
+        <p>ARTIST MANAGEMENT: <a href="mailto:JAKE@BRIGHTLIGHTSOFFICIAL.COM">JAKE HENNY</a></p>
+        <p>EMAIL: <a href="mailto:JAKE@BRIGHTLIGHTSOFFICIAL.COM">JAKE@BRIGHTLIGHTSOFFICIAL.COM</a></p>
+      </div>
+
+      <div class="footer__form">
+        <form data-form novalidate>
+          <h3 style="margin-bottom: 15px; font-size: 18px;">Subscribe to News</h3>
+          
+          <div class="form-group">
+            <label>
+              Name
+              <input name="name" type="text" autocomplete="name" placeholder="Your Name">
+            </label>
+          </div>
+
+          <div class="form-group">
+            <label>
+              Email
+              <input name="email" type="email" autocomplete="email" placeholder="Enter your email">
+            </label>
+          </div>
+
+          <label class="checkbox">
+            <input name="agreement" type="checkbox">
+            I agree to the processing of data
+          </label>
+
+          <button type="submit" class="btn btn--small">Subscribe</button>
+          
+          <p class="form-message" data-form-message aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="footer__socials">
+        <a href="#" aria-label="Apple Music"><img src="images/icon-apple.svg" alt="Apple"></a>
+        <a href="#" aria-label="Spotify"><img src="images/icon-spotify.svg" alt="Spotify"></a>
+        <a href="#" aria-label="Instagram"><img src="images/icon-instagram.svg" alt="Instagram"></a>
+        <a href="#" aria-label="Youtube"><img src="images/icon-youtube.svg" alt="Youtube"></a>
+        <a href="#" aria-label="Twitter"><img src="images/icon-twitter.svg" alt="Twitter"></a>
+        <a href="#" aria-label="Facebook"><img src="images/icon-facebook.svg" alt="Facebook"></a>
+      </div>
+      
+      <p class="footer__copyright">© 2020 DJ BRIGHT LIGHTS</p>
+    </div>
+  </footer>
+
+  <!-- 6. КОМПОНЕНТ: Модальное окно -->
+  <div class="modal" id="ticketModal" data-modal hidden>
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__content shape-leaf-30">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть">×</button>
+      <h3>Buy Tickets</h3>
+      <p>You are buying a ticket for the upcoming show.</p>
+      <button class="btn">Confirm Purchase</button>
+    </div>
+  </div>
+
+  <!-- 7. КОМПОНЕНТ: Куки-баннер -->
+  <div class="cookie-banner" id="cookieBanner" data-cookie-banner>
+    <p>We use cookies to improve your experience on our site.</p>
+    <button class="btn btn--small" type="button" data-cookie-accept>Accept</button>
+  </div>
+
+</body>
+</html>
